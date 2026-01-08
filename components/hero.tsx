@@ -27,9 +27,11 @@ export function Hero() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mt-4">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground text-lg px-8">
-              <span>Start Editing</span>
-              <span className="ml-2">🍌</span>
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground text-lg px-8" asChild>
+              <Link href="#generator">
+                <span>Start Editing</span>
+                <span className="ml-2">🍌</span>
+              </Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
               <Link href="#showcase">View Examples</Link>
