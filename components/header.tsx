@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import UserAuth from "./userAuth"
 
 export function Header() {
   return (
@@ -35,7 +36,10 @@ export function Header() {
             FAQ
           </Link>
         </nav>
-        <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">Try Now</Button>
+        <div className="flex items-center gap-3">
+          <UserAuth />
+          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">Try Now</Button>
+        </div>
       </div>
     </header>
   )
